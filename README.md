@@ -2,7 +2,7 @@
 
 Explore complex numbers through fractals: an original **Java Swing desktop application**, a live **Mandelbrot Atlas** study website, and eight mathematical reference PDFs.
 
-**[Open Mandelbrot Atlas](https://fractal-space-explorer.vercel.app/)** · **[Mandelbrot](https://fractal-space-explorer.vercel.app/mandelbrot)** · **[Julia](https://fractal-space-explorer.vercel.app/julia)** · **[Learn & proofs](https://fractal-space-explorer.vercel.app/learn)**
+**[Open Mandelbrot Atlas](https://fractal.ravero.in/)** · **[Mandelbrot](https://fractal.ravero.in/mandelbrot)** · **[Julia](https://fractal.ravero.in/julia)** · **[Learn & proofs](https://fractal.ravero.in/learn)**
 
 ![Mandelbrot set rendered by the Java application](https://github.com/user-attachments/assets/baa4ccc8-797d-47cd-b664-7d0065606654)
 
@@ -10,7 +10,7 @@ Explore complex numbers through fractals: an original **Java Swing desktop appli
 
 | | Mandelbrot Atlas — web | Java Swing — desktop |
 | --- | --- | --- |
-| Start | [Open in your browser](https://fractal-space-explorer.vercel.app/) | Compile and run the Java sources below |
+| Start | [Open in your browser](https://fractal.ravero.in/) | Compile and run the Java sources below |
 | Calculation | Java backend; the browser displays PNGs | Java computes and displays the image locally |
 | Explore | Zoom, pan, inspect coordinates, trace orbits and place a Julia marker | Zoom, pan, read coordinates and generate a Julia window |
 | Study | Explained proofs, diagrams and a downloadable handbook | Eight source PDFs in `Proofs/` |
@@ -50,9 +50,9 @@ Julia windows have their own zoom and iteration controls. To change the save loc
 
 ## Web controls and study workflow
 
-1. Open the [Mandelbrot explorer](https://fractal-space-explorer.vercel.app/mandelbrot). Drag to pan; scroll or double-left-click to zoom in. Double-right-click zooms out.
+1. Open the [Mandelbrot explorer](https://fractal.ravero.in/mandelbrot). Drag to pan; scroll or double-left-click to zoom in. Double-right-click zooms out.
 2. Open **Inspect** to enter a complex coordinate, center the Mandelbrot view or trace its orbit. Place a marker to choose a point directly on the image.
-3. Choose **Create Julia set** to use that coordinate as the fixed constant `c`, or enter a constant in the [Julia explorer](https://fractal-space-explorer.vercel.app/julia).
+3. Choose **Create Julia set** to use that coordinate as the fixed constant `c`, or enter a constant in the [Julia explorer](https://fractal.ravero.in/julia).
 4. Use **Fullscreen** for the viewer. With the viewer focused, arrow keys pan, `+` / `−` zoom and `Home` resets. `Esc` exits fullscreen.
 5. Explore with the preview settings, then use **Capture** for a detailed PNG. High-iteration captures can take minutes.
 
@@ -73,15 +73,15 @@ The **Julia set** is the boundary of the filled Julia set. The colored pictures 
 
 For $|c| \leq 2$, an orbit that reaches $|z| > 2$ escapes. The Mandelbrot set also provides a parameter map: the Julia set is connected exactly when the critical orbit of `0` remains bounded. It is not a geometric superset containing every Julia set.
 
-Try `c = 0` for the unit-circle Julia boundary or `c = -1` for the basilica pattern. Read the [Mandelbrot–Julia comparison](https://fractal-space-explorer.vercel.app/mandelbrot-vs-julia) and [escape-radius explanation](https://fractal-space-explorer.vercel.app/escape-radius-proof) for worked examples and assumptions.
+Try `c = 0` for the unit-circle Julia boundary or `c = -1` for the basilica pattern. Read the [Mandelbrot–Julia comparison](https://fractal.ravero.in/mandelbrot-vs-julia) and [escape-radius explanation](https://fractal.ravero.in/escape-radius-proof) for worked examples and assumptions.
 
 ### “God's set” and the story behind the name
 
-The Mandelbrot set is sometimes called the **“thumbprint of God”** or **“God's set”** as a poetic response to its intricate structure. These are nicknames, not a theorem or scientific evidence for a religious claim. The [Learn page](https://fractal-space-explorer.vercel.app/learn) connects that story with the recurrence, diagrams and proofs.
+The Mandelbrot set is sometimes called the **“thumbprint of God”** or **“God's set”** as a poetic response to its intricate structure. These are nicknames, not a theorem or scientific evidence for a religious claim. The [Learn page](https://fractal.ravero.in/learn) connects that story with the recurrence, diagrams and proofs.
 
 ## Proofs and reference notes
 
-The numbered PDFs correspond to references in the Java comments. The [web proof library](https://fractal-space-explorer.vercel.app/learn) adds explanations and diagrams; the [study handbook](https://fractal-space-explorer.vercel.app/proofs-explained.pdf) collects the expanded material.
+The numbered PDFs correspond to references in the Java comments. The [web proof library](https://fractal.ravero.in/learn) adds explanations and diagrams; the [study handbook](https://fractal.ravero.in/proofs-explained.pdf) collects the expanded material.
 
 | Note | Subject | Source PDF |
 | --- | --- | --- |
