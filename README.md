@@ -2,7 +2,7 @@
 
 Explore complex numbers through fractals: an original **Java Swing desktop application**, a live **Mandelbrot Atlas** study website, and eight mathematical reference PDFs.
 
-**[Open Mandelbrot Atlas](https://fractal.ravero.in/)** · **[Mandelbrot](https://fractal.ravero.in/mandelbrot)** · **[Julia](https://fractal.ravero.in/julia)** · **[Learn & proofs](https://fractal.ravero.in/learn)**
+**[Open Mandelbrot Atlas](https://fractal.ravero.in/)** · **[Mandelbrot](https://fractal.ravero.in/mandelbrot)** · **[Julia](https://fractal.ravero.in/julia)** · **[Learn & proofs](https://fractal.ravero.in/learn)** · **[Coordinate gallery](https://fractal.ravero.in/gallery)**
 
 ![Mandelbrot set rendered by the Java application](https://github.com/user-attachments/assets/baa4ccc8-797d-47cd-b664-7d0065606654)
 
@@ -95,6 +95,9 @@ The numbered PDFs correspond to references in the Java comments. The [web proof 
 | 2.3 | Translating the view while dragging | [Read](Proofs/UIUX%20equations/2.3.pdf) |
 
 ## Gallery
+
+Explore the [online coordinate gallery](https://fractal.ravero.in/gallery): twelve downloadable Mandelbrot and Julia captures produced by the original Java adapter at **800 × 600 pixels and 10,000 iterations**, with the original HSB palette. Each card links to the exact viewport and lists capture settings. The [render provenance](https://fractal.ravero.in/gallery-images/provenance.json) records the coordinates, iteration limit, engine identifier and PNG hashes for reproducibility.
+
 
 **Julia set for approximately `c = -0.704029749122184 - 0.26i`**
 
